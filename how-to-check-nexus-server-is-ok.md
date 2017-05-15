@@ -2,8 +2,8 @@
 
 #!/bin/bash
 
-gen_settings_xml()
-{
+#gen_settings_xml
+
 cat >settings.xml <<"EOF"
 <?xml version="1.0" encoding="UTF-8"?>
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" 
