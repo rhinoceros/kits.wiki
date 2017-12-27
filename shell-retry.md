@@ -1,5 +1,5 @@
 
-`
+```
 # $1 - the max number of attempts
 # $2... - the command to run
 retry() {
@@ -21,7 +21,6 @@ retry() {
     done
 }
 
-
 function retry()
 {
         local n=0;local try=$1
@@ -41,4 +40,4 @@ function retry()
         done
         set -e
 }
-`
+```
