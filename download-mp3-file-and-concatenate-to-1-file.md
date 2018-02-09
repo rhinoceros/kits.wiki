@@ -21,6 +21,9 @@ cat ~/Downloads/111.htm|grep ".mp3"|awk -F' ' '{print $5;}'|awk -F'?' '{print $1
 
 
 **# 合并当前目录下nseaud*.mp3 开头的文件**
+```
+brew install ffmpeg
+```
 
 ```
 #!/bin/bash
