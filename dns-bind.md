@@ -287,3 +287,29 @@ zone "f.e.f.ip6.arpa"           { type master; file "named.empty"; };
 // IP6.INT is Deprecated (RFC 4159)
 zone "ip6.int"                  { type master; file "named.empty"; };
 ```
+
+```
+#登录DNS服务器
+
+  nsudpate
+
+    #增加A记录        
+    server 127.0.0.1
+    update add 需要解析的域名 86400 IN A IP
+    send
+
+    #增加CNAME记录        
+    server 127.0.0.1
+    update add 需要解析的域名 86400 IN CNAME  完整域名
+    send
+
+    #删除A记录        
+    server 127.0.0.1
+    update delete 需要删除解析的域名 86400 IN A  IP
+    send
+
+    #删除CNAME记录        
+    server 127.0.0.1
+    update delete 需要删除解析的域名 86400 IN CNAME  完整域名
+    send
+```
