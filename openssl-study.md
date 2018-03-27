@@ -207,3 +207,4 @@ openssl pkcs12 -export -clcerts -inkey /etc/kubernetes/pki/dashboard/dashboard.k
 * http://xstarcd.github.io/wiki/sysadmin/openssl_genrsa_req_sign.html
 * http://www.ruanyifeng.com/blog/2013/06/rsa_algorithm_part_one.html
 * http://www.ruanyifeng.com/blog/2013/07/rsa_algorithm_part_two.html
+*  https://mritd.me/2016/07/02/%E4%BA%92%E8%81%94%E7%BD%91%E5%8A%A0%E5%AF%86%E5%8F%8AOpenSSL%E4%BB%8B%E7%BB%8D%E5%92%8C%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8/
