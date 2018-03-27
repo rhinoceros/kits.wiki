@@ -195,3 +195,15 @@ openssl pkcs12 -export -clcerts -inkey /etc/kubernetes/pki/apiserver-kubelet-cli
 openssl pkcs12 -export -clcerts -inkey /etc/kubernetes/pki/dashboard/dashboard.key  -in /etc/kubernetes/pki/dashboard/dashboard.crt  -out dashboard.p12 -name "dashboard"
 
 ```
+
+
+
+***
+
+* https://linux.cn/article-8856-1.html
+* http://www.cnblogs.com/yjmyzz/p/openssl-tutorial.html
+* http://www.moserware.com/2009/06/first-few-milliseconds-of-https.html
+* http://www.tldp.org/HOWTO/SSL-Certificates-HOWTO/x64.html
+* http://xstarcd.github.io/wiki/sysadmin/openssl_genrsa_req_sign.html
+* http://www.ruanyifeng.com/blog/2013/06/rsa_algorithm_part_one.html
+* http://www.ruanyifeng.com/blog/2013/07/rsa_algorithm_part_two.html
